@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+    <comment>KhanzaHMS</comment> 
+    <entry key="HOST">Hz0KKJW+==</entry>
+    <entry key="DATABASE">==</entry>
+    <entry key="PORT">==</entry>
+    <entry key="USER">==</entry>
+    <entry key="PAS">+==</entry>
+    <entry key="CARICEPAT">aktif</entry>
+    <entry key="HOSTHYBRIDWEB">+==</entry>
+    <entry key="USERHYBRIDWEB">B/==</entry>
+    <entry key="PASHYBRIDWEB">/de9oF0A==</entry>
+    <entry key="HYBRIDWEB">kyc</entry>
+    <entry key="PORTWEB">80</entry>
+    <entry key="URLAPIBPJS">https://apijkn.bpjs-kesehatan.go.id/vclaim-rest/</entry>
+    <entry key="SECRETKEYAPIBPJS">???????????</entry>
+    <entry key="CONSIDAPIBPJS">???????????????</entry>
+    <entry key="USERKEYAPIBPJS">???????????????????????</entry>
+    <entry key="DIAGNOSARUJUKANMASUKAPIBPJS">no</entry>
+    <entry key="JADIKANBOOKINGSURATKONTROLAPIBPJS">no</entry>
+    <entry key="URLAPIAPLICARE">https://new-api.bpjs-kesehatan.go.id/aplicaresws</entry>
+    <entry key="SECRETKEYAPIAPLICARE">??</entry>
+    <entry key="CONSIDAPIAPLICARE">???</entry>
+    <entry key="USERKEYAPIAPLICARE">???</entry>
+    <entry key="URLAPIMOBILEJKN">https://apijkn.bpjs-kesehatan.go.id/antreanrs</entry>
+    <entry key="SECRETKEYAPIMOBILEJKN">njg??QqhXzw==</entry>
+    <entry key="CONSIDAPIMOBILEJKN">Yub21pov??uGhbA==</entry>
+    <entry key="USERKEYAPIMOBILEJKN">ehMb1uqBoR4trgH8??HXyPNuh</entry>
+    <entry key="ADDANTRIANAPIMOBILEJKN">yes</entry>
+    //<entry key="URLFINGERPRINTBPJS">https://fp.bpjs-kesehatan.go.id/finger-rest/</entry>
+    //<entry key="URLAPLIKASIFINGERPRINTBPJS">C:\Users\User\Downloads\Telegram Desktop\frista.v.3.0.1\frista.exe==</entry>
+    <entry key="USERFINGERPRINTBPJS">RHnYlQfy0N?OWZRw==</entry>
+    <entry key="PASSWORDFINGERPRINTBPJS">Jeq42S?93zwu9A==</entry>
+    <entry key="URLAPLIKASIFRISTA">C:\Users\User\Downloads\Telegram Desktop\frista.v.3.0.1\frista.exe==</entry>
+    //<entry key="AKTIFKANPRINTBARCODEOTOMATIS">no</entry>
+</properties>

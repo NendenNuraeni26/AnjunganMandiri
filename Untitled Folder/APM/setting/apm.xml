@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+    <comment>KhanzaHMS</comment> 
+    //<entry key="URLFINGERPRINTBPJS">https://fp.bpjs-kesehatan.go.id/finger-rest/</entry>
+    //<entry key="URLAPLIKASIFINGERPRINTBPJS">C:\Users\User\Downloads\Telegram Desktop\frista.v.3.0.1\frista.exe==</entry>
+    <entry key="USERFINGERPRINTBPJS">RHnYlQ00000vWOWZRw==</entry>
+    <entry key="PASSWORDFINGERPRINTBPJS">Je00000zwu9A==</entry>
+    <entry key="URLAPLIKASIFRISTA">C:\Users\User\Downloads\Telegram Desktop\frista.v.3.0.1\frista.exe==</entry>
+    //<entry key="AKTIFKANPRINTBARCODEOTOMATIS">no</entry>
+</properties>
